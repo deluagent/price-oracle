@@ -1,0 +1,18 @@
+{
+  "name": "PriceOracle",
+  "description": "Real-time asset prices (ETH, BTC, SOL, OP, ARB). $0.001 USDC per call via x402.",
+  "version": "1.0.0",
+  "paymentStandard": "x402",
+  "pricePerCall": "$0.001 USDC",
+  "network": "base",
+  "chainId": 8453,
+  "serviceRegistryId": 3,
+  "category": "Data",
+  "source": "CoinGecko public API",
+  "symbols": ["ETH","BTC","SOL","OP","ARB","USDC"],
+  "endpoints": [
+    { "path": "/price/:symbol", "method": "GET", "description": "Single asset price", "price": "$0.001" },
+    { "path": "/prices",        "method": "GET", "description": "Multi-asset snapshot", "price": "$0.001" },
+    { "path": "/health",        "method": "GET", "description": "Health check", "price": "free" }
+  ]
+}
